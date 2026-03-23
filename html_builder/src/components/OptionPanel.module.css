@@ -1,0 +1,147 @@
+.root { display: flex; flex-direction: column; }
+
+.sec {
+  padding: 16px;
+  border-bottom: 1px solid var(--bdr);
+}
+
+.secLbl {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.sel {
+  width: 100%;
+  background: var(--surf2);
+  border: 1px solid var(--bdr2);
+  color: var(--txt);
+  font-size: 12px;
+  padding: 8px 10px;
+  border-radius: 7px;
+  outline: none;
+  appearance: none;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.sel:focus { border-color: var(--acc); }
+
+.typeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+.typeBtn {
+  background: var(--surf2);
+  border: 1px solid var(--bdr2);
+  color: var(--muted);
+  border-radius: 7px;
+  padding: 8px 5px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  transition: all 0.15s;
+  text-align: center;
+}
+
+.typeBtn:hover { border-color: var(--acc); color: var(--txt2); }
+
+.typeBtnActive {
+  background: rgba(124, 106, 247, 0.15) !important;
+  border-color: var(--acc) !important;
+  color: #a89cf7 !important;
+}
+
+.cssRow { display: flex; gap: 5px; margin-top: 8px; }
+
+.cssBtn {
+  flex: 1;
+  background: var(--surf2);
+  border: 1px solid var(--bdr2);
+  color: var(--muted);
+  border-radius: 7px;
+  padding: 7px 4px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  transition: all 0.15s;
+}
+
+.cssBtn:hover { border-color: var(--acc); color: var(--txt2); }
+
+.cssBtnActive {
+  background: rgba(124, 106, 247, 0.15) !important;
+  border-color: var(--acc) !important;
+  color: #a89cf7 !important;
+}
+
+.checkGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  padding: 7px 9px;
+  border: 1px solid var(--bdr2);
+  border-radius: 7px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--muted);
+  transition: all 0.15s;
+  user-select: none;
+}
+
+.check:hover { border-color: var(--acc); color: var(--txt2); }
+
+.checkOn {
+  background: rgba(124, 106, 247, 0.08);
+  border-color: var(--acc) !important;
+  color: var(--txt) !important;
+}
+
+.checkInput { display: none; }
+
+.checkBox {
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+  flex-shrink: 0;
+  border: 2px solid var(--bdr2);
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+  color: white;
+  transition: all 0.15s;
+}
+
+.checkOn .checkBox {
+  background: var(--acc);
+  border-color: var(--acc);
+}
+
+.textarea {
+  width: 100%;
+  background: var(--surf2);
+  border: 1px solid var(--bdr2);
+  color: var(--txt);
+  font-size: 12px;
+  padding: 9px 10px;
+  border-radius: 7px;
+  outline: none;
+  resize: vertical;
+  line-height: 1.5;
+  transition: border-color 0.15s;
+}
+
+.textarea:focus { border-color: var(--acc); }
+.textarea::placeholder { color: var(--muted); }

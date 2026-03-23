@@ -1,0 +1,50 @@
+:root {
+  --bg: #0a0a0f;
+  --surf: #0e0e16;
+  --surf2: #0d0d14;
+  --surf3: #13131e;
+  --bdr: #1e1e2e;
+  --bdr2: #2a2a3e;
+  --acc: #7c6af7;
+  --acc2: #f7706a;
+  --acc-glow: rgba(124, 106, 247, 0.18);
+  --txt: #e8e8f2;
+  --txt2: #a0a0b8;
+  --muted: #5a5a7a;
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--txt);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bdr2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+select, textarea, input {
+  font-family: var(--font-mono);
+  color: var(--txt);
+}
+
+select option { background: var(--surf); }
+
+button { cursor: pointer; font-family: var(--font-display); }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
